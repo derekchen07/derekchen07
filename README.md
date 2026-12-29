@@ -1,6 +1,6 @@
 ## Hi, I'm Derek 👋
 
-I'm an 1A Software Engineering student @ University of Waterloo. 
+I'm a 1B Software Engineering student @ University of Waterloo. 
 
 I'm currently interested in applied AI! I previously spent a co-op term at the Ontario Ministry of Transportation, where I led a GitHub Copilot rollout to their 220 developers and built an internal library of custom agents, skills, and workflows.
 
